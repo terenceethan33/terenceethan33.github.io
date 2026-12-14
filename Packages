@@ -21,10 +21,10 @@ Maintainer: terenceethan33
 Installed-Size: 176
 Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0), firmware (<= 16.0)
 Filename: ./debs/com.terenceethan33.siriai_1.3_iphoneos-arm.deb
-Size: 15054
-MD5sum: 0488b9dbd5ac5ba7ab74dde2dee50bd1
-SHA1: 7b7db4c1b31c8ef893326e6d6eea1b26e8b115f7
-SHA256: 55e17e48a44ffc559ed834b1e16d986ca1e84ce50c056003c8fdfe45a6c2c8a4
+Size: 15056
+MD5sum: 9489fadd64274c8c11fea409b0a25108
+SHA1: 754e74e6817e8c976a15b3289962bbba634c054f
+SHA256: 68bb4cd4b41e376056ecb2f7c71f195bd436c87bcc519ebfc5fef30ea2c427c6
 Section: Tweaks
 Description: Rootful tweak that always routes Siri queries to the Google Gemini API on iOS 15.0.0 - 16.0.0 (including 15.8.5 - 15.8.8), with a Gemini model library and Settings panel.
 Author: terenceethan33
