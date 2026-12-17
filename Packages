@@ -82,3 +82,20 @@ Author: terenceethan33
 Icon: https://raw.githubusercontent.com/terenceethan33/siri-ai-for-rootful-ios/main/Prefs/Resources/icon.png
 Name: SiriAI
 
+Package: com.terenceethan33.siriai
+Version: 2.0~beta3
+Architecture: iphoneos-arm
+Maintainer: terenceethan33
+Installed-Size: 19344
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0), firmware (<= 16.0)
+Filename: ./debs/com.terenceethan33.siriai_2.0~beta3_iphoneos-arm.deb
+Size: 7159964
+MD5sum: 9d2f1e996ad5befbd8b64353ee36b1b0
+SHA1: 69a0478b3b4137e5e0a93405f97adede1e427924
+SHA256: f23ed290b1e5fcd95abc3e3a7c7d9d6752a590834b6be42b75cb5440be9242ac
+Section: Tweaks
+Description: Rootful tweak routing Siri to Gemini (with Thinking Level), ChatGPT (Paid, beta), and Local AI with llama.cpp (A11+, beta) on iOS 15.0.0 - 16.0.0, with fixed Siri/Enhanced voices.
+Author: terenceethan33
+Icon: https://raw.githubusercontent.com/terenceethan33/siri-ai-for-rootful-ios/main/Prefs/Resources/icon.png
+Name: SiriAI
+
