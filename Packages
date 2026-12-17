@@ -99,3 +99,19 @@ Author: terenceethan33
 Icon: https://raw.githubusercontent.com/terenceethan33/siri-ai-for-rootful-ios/main/Prefs/Resources/icon.png
 Name: SiriAI
 
+Package: com.terenceethan33.siriai
+Version: 2.0~beta4
+Architecture: iphoneos-arm
+Maintainer: terenceethan33
+Installed-Size: 19360
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0), firmware (<< 17.0)
+Filename: ./debs/com.terenceethan33.siriai_2.0~beta4_iphoneos-arm.deb
+Size: 7162344
+MD5sum: 74ebc29566108ce00e61d469f8fd8130
+SHA1: a4ba93d72a7d4f5a76c8a17062144d496701405c
+SHA256: b4a159679fc912ce434fa4dc4cdce5a7872d59e1668af1a9923b27d4fced8d3b
+Section: Tweaks
+Description: Replace Siri responses with Gemini, ChatGPT (beta), or Local AI (A10+ beta) on rootful iOS 15.0–16.0.
+Author: terenceethan33
+Name: SiriAI
+
