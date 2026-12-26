@@ -116,6 +116,22 @@ Author: terenceethan33
 Name: SiriAI
 
 Package: com.terenceethan33.siriai
+Version: 2.0~beta5PATCHED
+Architecture: iphoneos-arm
+Maintainer: terenceethan33
+Installed-Size: 22276
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0), firmware (<< 17.0)
+Filename: ./debs/com.terenceethan33.siriai_2.0.beta5PATCHED_iphoneos-arm.deb
+Size: 7622890
+MD5sum: 57e059ab5925f70ad4cf5b59534498fd
+SHA1: 67139e5955378ee5d1d49172d40f1954813773cf
+SHA256: 6cc90db595c6fe7a5483bfeb2832df453ab01e0e8457f11fbc2e2df935888f1b
+Section: Tweaks
+Description: Replace Siri responses with Gemini, ChatGPT (beta), OpenRouter (beta), or Local AI (A10+ beta) on rootful iOS 15.0–16.x.
+Author: terenceethan33
+Name: SiriAI
+
+Package: com.terenceethan33.siriai
 Version: 2.0~betaPATCHED
 Architecture: iphoneos-arm
 Maintainer: terenceethan33
